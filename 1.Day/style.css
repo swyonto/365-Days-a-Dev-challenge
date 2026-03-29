@@ -33,7 +33,7 @@ body {
     gap: 1rem;
 }
 .cardImageContainer{
-    height: clamp(170px ,50% ,180px );
+   height: clamp(150px, 40%, 220px);
     background-color: rgb(255, 255, 255);
 overflow: hidden;
 

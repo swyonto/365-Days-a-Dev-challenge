@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cards and Filter</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            height: 100vh;
+            width: 100vw;
+            background-color: #111111;
+            color: #eeeeee;
+            font-family: 'poppins';
+            font-size: 1rem;
+            font-weight: 400;
+        }
+
+          .card-container {
+              width: 100%;
+              height: 100%;
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+              gap: 20px;
+              padding: 20px;
+          }
+          .card {
+              background-color: #fff;
+              border-radius: 10px;
+              box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+              overflow: hidden;
+              width: 300px;
+              height: 440px;
+          }
+          .card-img-container {
+              width: 100%;
+              height: 50%;
+              overflow: hidden;
+          }
+          .card-img-container img {
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+          }
+          .card-content-container {
+              padding: 20px;
+          }
+          .card-content-container h1 {
+              margin: 0;
+              font-size: 24px;
+              color: #333;
+          }
+          .card-content-container p {
+              color: #777;
+              font-size: 14px;
+              line-height: 1.5;
+              margin: 10px 0;
+              background-color:#ff9900;
+              color: white;
+              padding: 0.2rem 0.6rem ;
+              display: inline;
+              border-radius: 1rem ;
+          }
+          .btn {
+              text-align: center;
+              margin-top: 20px;
+          }
+          .btn button {
+              width: 100%;
+              background-color: #007BFF;
+              border: none;
+              color: white;
+              padding: 10px 20px;
+              font-size: 16px;
+              border-radius: 5px;
+              cursor: pointer;
+          }
+          .btn button:hover {
+              background-color: #0056b3;
+          }
+          .filterbar{
+            width: 100%;
+            display: flex;
+            height: 60px;
+            align-items: center;
+            justify-content: space-around;
+            background-color:#2d92ff;
+            padding: 0.2rem 0.9rem ;
+           .searchInput{
+                width: 50%;
+                height: 50%;
+                
+                outline: 2px #007BFF;
+                accent-color:#007BFF;
+                padding: 0.2rem 0.5rem ;
+                border-radius: 0.5rem ;
+                border: none;
+
+            }
+            
+          }
+          .sortItems{
+            display: flex;
+            width: 50%;
+            height: 100%;
+flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem ;
+           
+          }
+          
+          .sortItem{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            input{
+                accent-color:#007BFF;
+            }
+          
+          }
+
+          input[type="text"]::placeholder{
+            color:#007BFF;
+            font-weight: 600;
+          }
+      </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="filterbar">
+        <input type="text" placeholder="search here" class="searchInput" />
+        <div class="sortItems">
+          <div class="sortItem">
+            <label for="lowToHigh">lowToHigh</label>
+            <input class="sortItemInput" name="price" id="lowToHigh" type="radio" />
+          </div>
+           <div class="sortItem">
+            <label for="hightToLow">hightToLow</label>
+            <input class="sortItemInput" name="price" id="hightToLow" type="radio" />
+          </div>
+           <div class="sortItem">
+            <label for="roundDial">roundDial</label>
+            <input class="sortItemInput" name="dial" id="roundDial" type="checkbox" />
+          </div>
+            <div class="sortItem">
+            <label for="squareDial">squareDial</label>
+            <input class="sortItemInput" name="dial" id="squareDial" type="checkbox" />
+          </div>
+          
+        </div>
+      </div>
+      <div class="card-container">
+       
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
